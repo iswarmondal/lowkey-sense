@@ -1,0 +1,14 @@
+# Index (generated)
+index/faiss.index
+index/metadata.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.local
+
+# OS
+.DS_Store

@@ -1,0 +1,13 @@
+# Image RAG POC
+Pillow>=10.0.0
+numpy>=1.24.0
+faiss-cpu>=1.7.4
+openai>=1.0.0
+httpx>=0.25.0
+
+# Local embedding fallback (CPU-friendly)
+sentence-transformers>=2.2.0
+
+# Optional: FastAPI for future REST API
+# fastapi>=0.104.0
+# uvicorn>=0.24.0
